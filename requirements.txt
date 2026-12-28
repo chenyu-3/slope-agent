@@ -1,0 +1,14 @@
+# Web 工作台、核心业务与测试主要使用 Python 3.10+ 标准库 + Pillow/numpy。
+# 本机即时识图（不联网、不用华为云）使用下列包；项目已在 local_packages/ 中自带一份
+# 适用于 Windows x64 + Python 3.12 的安装副本，无需再 pip install 即可运行。
+# 换机器/换 Python 版本需要重装时：
+#   python -m pip install -r requirements.txt
+rapidocr_onnxruntime==1.4.4
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+Pillow==13.0.0
+pyclipper==1.4.0
+Shapely==2.2.0
+PyYAML==6.0.5
+six==1.17.0

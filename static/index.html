@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>边坡智析 Agent · 露天煤矿边坡监测</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M5 37 19 13l8 14 5-8 11 18H5Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M12 37h25" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+            <circle cx="36" cy="12" r="4" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">边坡智析</div>
+          <div class="brand-en">SLOPE INTELLIGENCE AGENT</div>
+        </div>
+      </div>
+      <button class="new-chat-btn" id="new-chat-btn" type="button"><span>＋</span> 新对话</button>
+      <div class="side-section-label">智能助手</div>
+      <nav class="nav" id="nav">
+        <button data-action="navigate" data-page="chat" class="active"><span class="nav-ico">聊</span><span><b>AI 助手</b><small>像聊天一样分析边坡监测</small></span></button>
+      </nav>
+      <div class="chat-history-side" id="chat-history-side"></div>
+      <div class="side-section-label">工作台</div>
+      <nav class="nav" id="work-nav">
+        <button data-action="navigate" data-page="overview"><span class="nav-ico">总</span><span><b>项目工作台</b><small>看整体进度与五步体验</small></span></button>
+        <button data-action="navigate" data-page="interfaces"><span class="nav-ico">屏</span><span><b>看懂界面</b><small>上传截图，识别并核对读数</small></span></button>
+        <button data-action="navigate" data-page="data"><span class="nav-ico">数</span><span><b>查看数据</b><small>数据从哪来、长什么样</small></span></button>
+        <button data-action="navigate" data-page="trend"><span class="nav-ico">势</span><span><b>看趋势</b><small>位移怎么变，和谁比</small></span></button>
+        <button data-action="navigate" data-page="decision"><span class="nav-ico">判</span><span><b>智能分析</b><small>运行一次风险判断</small></span></button>
+        <button data-action="navigate" data-page="work"><span class="nav-ico">优</span><span><b>处理与改进</b><small>反馈结果、改进预警标准</small></span></button>
+      </nav>
+      <div class="side-loop">
+        <div class="side-loop-title">使用流程</div>
+        <div class="loop-chain"><span>传截图</span><i>→</i><span>核对</span><i>→</i><span>入库</span><i>→</i><span>看数据</span><i>→</i><span>问 AI</span></div>
+        <p>空白项目，不含预置业务数据。<br>所有读数由你上传、核对并确认。</p>
+      </div>
+      <div class="sidebar-foot">
+        <span class="dot"></span> v1.0 · 软件工程实践第3阶段
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-title">
+          <div class="eyebrow" id="page-eyebrow">项目首页</div>
+          <h1 id="page-title">边坡监测智能分析演示</h1>
+        </div>
+        <div class="top-actions">
+          <div class="mode-pill" id="mode-badge" title="">运行模式加载中…</div>
+          <div class="rule-pill" id="rule-badge">预警标准 —</div>
+          <button class="btn ghost small" id="reset-btn" title="删除所有业务数据，恢复空白项目；模型配置与密钥保留">清空全部数据</button>
+        </div>
+      </header>
+      <main id="main">
+        <div class="loading-panel"><div class="spinner"></div><span>正在装载 Agent 工作台…</span></div>
+      </main>
+      <footer class="footer">
+        <span>边坡智析 Agent · 软件工程实践第3阶段课程原型</span>
+        <span>所有监测数值为明确标注的教学仿真；公开界面图片版权归原作者所有。</span>
+      </footer>
+    </div>
+  </div>
+  <div id="toast-wrap" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

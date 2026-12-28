@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/demo.db
+data/demo.db-*
+data/_test_*.db
+data/_test_tmp/
+data/edge_profile/
+data/uploads/
+data/uploads_*/
+data/_fixture_evidence/
+data/chat_model.json
+data/chat_model_*.tmp
+docs/ui_verification.json
+docs/ui_verification.txt
+docs/test_output.txt
